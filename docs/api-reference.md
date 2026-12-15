@@ -32,3 +32,23 @@
   "max_tokens": 150,
   "temperature": 0.3
 }
+{
+  "id": "chatcmpl-EvRRtk8IbW7ObeTxB8BvtzCxw9f6C",
+  "object": "chat.completion",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "O horário de check-out do hotel é geralmente até às 12h00 (meio-dia). Se precisar de um horário diferente, por favor, avise para que possamos verificar a disponibilidade. Posso ajudar com mais alguma coisa?"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 46,
+    "total_tokens": 74
+  }
+}
